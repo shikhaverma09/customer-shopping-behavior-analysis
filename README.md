@@ -15,7 +15,7 @@ The primary business question is:
 
 > How can the company leverage consumer shopping data to identify trends, improve customer engagement, and optimize marketing and product strategies?
 
-[View Business Problem Document](Business%20Problem%20Document.pdf)
+[View Business Problem Document](Business%20Problem%20%20Document.pdf)
 
 ## Dataset Overview
 
@@ -149,7 +149,7 @@ Average Review Rating =
 AVERAGE(customer_shopping[review_rating])
 ```
 
-[Download Power BI Dashboard](customer_behavior_dashboard.pbix)
+[View Power BI Dashboard File](customer_behavior_dashboard.pbix)
 
 ## Key Performance Indicators
 
@@ -207,17 +207,18 @@ AVERAGE(customer_shopping[review_rating])
 
 | File | Description |
 |---|---|
-| [Business Problem Document](Business%20Problem%20Document.pdf) | Business problem and objectives |
+| [Business Problem Document](Business%20Problem%20%20Document.pdf) | Business problem and objectives |
 | [Original Dataset](customer_shopping_raw.xlsx) | Raw customer shopping data |
 | [Cleaned Dataset](customer_shopping_cleaned.csv) | Cleaned and transformed dataset |
 | [Python Notebook](Customer_Shopping_Behaviour_Analysis.ipynb) | Data cleaning and feature engineering |
 | [SQL Analysis](customer_shopping_analysis.sql) | Ten business questions and SQL queries |
 | [Power BI Dashboard](customer_behavior_dashboard.pbix) | Interactive dashboard file |
 | [Dashboard Preview](dashboard.png) | Dashboard screenshot |
-| [Project Report](customer_shopping_project_report.pdf) | Detailed project documentation |
-| [Project Presentation](customer_shopping_presentation.pdf) | Project findings and recommendations |
-| [PowerPoint Presentation](customer_shopping_presentation.pptx) | Editable presentation |
+| [Project Report](customer_shopping_project_report.docx) | Detailed project documentation |
+| [Project Presentation — PDF](Customer-Behavior-Analysis%20Presentation%20PDF.pdf) | Project findings and recommendations |
+| [Project Presentation — PPT](customer_shopping_presentation.pptx) | Editable PowerPoint presentation |
 
+**Note:** Power BI, Word, and PowerPoint files may require downloading and opening in their respective applications.
 
 ## Learning Outcomes
 
@@ -254,6 +255,7 @@ The implementation was adapted using Google Colab, manual CSV-based data integra
 Aspiring Data Analyst
 
 [LinkedIn](https://www.linkedin.com/in/shikha-verma9112/) | [GitHub](https://github.com/shikhaverma09)
+
 
 
 
